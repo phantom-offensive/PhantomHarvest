@@ -51,6 +51,14 @@ func getBrowserProfiles() []browserProfile {
 				loginDB: "Login Data", histDB: "History", cookieDB: "Cookies",
 			},
 			{
+				name: "Opera",
+				paths: []string{
+					"AppData/Roaming/Opera Software/Opera Stable/Default",
+					"AppData/Roaming/Opera Software/Opera Stable/Profile 1",
+				},
+				loginDB: "Login Data", histDB: "History", cookieDB: "Cookies",
+			},
+			{
 				name: "Firefox",
 				paths: []string{
 					"AppData/Roaming/Mozilla/Firefox/Profiles",
@@ -80,6 +88,11 @@ func getBrowserProfiles() []browserProfile {
 			{
 				name:    "Edge",
 				paths:   []string{"Library/Application Support/Microsoft Edge/Default"},
+				loginDB: "Login Data", histDB: "History", cookieDB: "Cookies",
+			},
+			{
+				name:    "Opera",
+				paths:   []string{"Library/Application Support/com.operasoftware.Opera/Default"},
 				loginDB: "Login Data", histDB: "History", cookieDB: "Cookies",
 			},
 			{
@@ -113,6 +126,11 @@ func getBrowserProfiles() []browserProfile {
 		{
 			name:    "Brave",
 			paths:   []string{".config/BraveSoftware/Brave-Browser/Default"},
+			loginDB: "Login Data", histDB: "History", cookieDB: "Cookies",
+		},
+		{
+			name:    "Opera",
+			paths:   []string{".config/opera/Default"},
 			loginDB: "Login Data", histDB: "History", cookieDB: "Cookies",
 		},
 	}

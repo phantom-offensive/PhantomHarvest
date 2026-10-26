@@ -171,6 +171,12 @@ func DecryptChromiumProfile(profileDir, browserName string) (result []DecryptedF
 			out = append(out, cards...)
 		}
 	}
+	// Bookmarks (skipped in logins-only mode)
+	if !loginsOnly {
+		if bookmarks, err := DumpChromiumBookmarks(profileDir, browserName); err == nil {
+			out = append(out, bookmarks...)
+		}
+	}
 
 	if len(out) == 0 {
 		out = append(out, DecryptedFinding{
